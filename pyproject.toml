@@ -11,7 +11,7 @@ keywords = ["fhir", "SPARC", "Clinic Description Annotator"]
 dynamic = ["version"]
 authors = [{ name = "Linkun Gao", email = "gaolinkun123@gmail.com" }]
 dependencies = [
-    "pydicom==2.4.4",
+    "pydicom==2.4.5",
     "pyyaml==6.0.2",
     "pathlib==1.0.1",
     "pandas>=2.3.3",
@@ -24,14 +24,13 @@ classifiers = [
     "Operating System :: OS Independent",
     "Programming Language :: Python",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.9",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Topic :: Internet :: WWW/HTTP",
     "Topic :: Software Development :: Libraries :: Python Modules",
 ]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 
 [project.optional-dependencies]
 test = ["pytest>=6.2.4"]
@@ -49,11 +48,11 @@ exclude_also = [
 ]
 
 [tool.black]
-target-version = ["py39"]
+target-version = ["py310"]
 line-length = 100
 
 [tool.ruff]
-target-version = "py39"
+target-version = "py310"
 line-length = 100
 extend-exclude = ["emded"]
 
