@@ -1,6 +1,6 @@
 # Clinical Description Annotator
 
-![Python3.9+](https://img.shields.io/badge/python_3.9+-34d399)
+![Python3.10+](https://img.shields.io/badge/python_3.10+-34d399)
 ![PyPI - Version](https://img.shields.io/pypi/v/fhir-cda)
 
 Annotator for annotating measurement results, workflows, workflow tools, models, and workflow tool process datasets in
